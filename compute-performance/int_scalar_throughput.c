@@ -109,7 +109,7 @@ static int int_alu_loop(long long iters)
 
 
 int main() {
-    const long long iters = 50000000000LL;
+    const long long iters = 5000000000LL;
     int sink;
 
     struct timespec t0, t1;
